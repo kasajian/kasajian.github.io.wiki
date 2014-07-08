@@ -3,9 +3,10 @@
 
 However, if you only remove from disk, without git, they will show up in "changed by not updated / unstaged" area, which will require a git rm.
 
-If the file as modified, use -f is used to force removal.
+If the file as modified, use `-f` is used to force removal.
 
 If you accidentally added a file to git, and wish to remove it only from git, but not the disk, use:
+
     git rm --cached (filename)
 
 Using wild-cards with rm requires backslash.  eg.:
