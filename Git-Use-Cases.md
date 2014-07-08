@@ -12,7 +12,7 @@
 ###### _and undoing changes prior to commit_
 ##### [[Git - Add new files]]
 
-### Modify an existing file in a repository
+### Push an existing repository to remote
 ##### [[Git - Modify files]]
 
 ### Status of a repository and the five stages of a file
