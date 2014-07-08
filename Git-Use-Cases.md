@@ -1,7 +1,7 @@
 ### General Prerequisites
 ##### [[Git - General Prerequisites]]
 
-### Make a folder into a Git Repository
+### Make an existing directory into a Git repository
 ##### [[Git - Initialize Repository]]
 
 
