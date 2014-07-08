@@ -29,5 +29,8 @@
 ### Viewing History
 ##### [[Git - History]]
 
+### Tagging / Labeling a commit
+##### [[Git - Tagging]]
+
 ### Branching
 ##### [[Git - Branching]]
