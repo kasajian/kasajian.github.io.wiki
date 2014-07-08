@@ -5,6 +5,7 @@
 ##### [[Git - Initialize Repository]]
 
 ### Make a Git repository from another (remote) repository
+###### _and get latest_
 ##### [[Git - Clone and Pull Repository]]
 
 ### Add / Modify / Commit files to a repository
