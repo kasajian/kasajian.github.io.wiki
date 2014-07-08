@@ -15,3 +15,6 @@
 
 ### Status of a repository and the five stages of a file
 ##### [[Git - The stages of a file]]
+
+### What's changed?
+##### [[Git - Diffs]]
