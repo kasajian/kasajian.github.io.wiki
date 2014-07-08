@@ -1,4 +1,5 @@
 1. Install Git
+ - [git-scm.com/download](http://git-scm.com/download/)
 
 2. Introduce yourself:
 
@@ -7,26 +8,32 @@
 
 3. Set up Editor.  Pick your favorite:
 
-- OS X:
+ - OS X:
 
-        git config --global --add core.editor "open -W -e -n"
-- Windows:
+      `git config --global --add core.editor "open -W -e -n"`
+ - Windows:
 
-        git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
-or
+      `git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
 
-        git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+         or
 
-- Generic:
+      `git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
 
-        git config --global core.editor "vi"
-or
+ - Generic:
 
-        git config --global core.editor 'vim'
-or
+        `git config --global core.editor 'vim'`
 
-        git config --global core.editor emacs
+         or
 
-4.  Set up merge tool:
+        `git config --global core.editor emacs`
+
+4. Set up merge tool:
 
         git config --global merge.tool kdiff3
+
+5. Color Options:
+
+        git config --global color.diff auto
+        git config --global color.status auto
+        git config --global color.branch auto
+
