@@ -13,7 +13,7 @@
 ##### [[Git - Add new files]]
 
 ### Push an existing repository to remote
-##### [[Git - Modify files]]
+##### [[Git - Push]]
 
 ### Status of a repository and the five stages of a file
 ##### [[Git - The stages of a file]]
