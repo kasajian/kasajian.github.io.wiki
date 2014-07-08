@@ -10,4 +10,5 @@
 ### Add new files to an existing repository
 ##### [[Git - Add new files]]
 
-
+### The five stages of a file
+##### [[Git - The stages of a file]]
