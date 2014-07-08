@@ -22,4 +22,7 @@
 ### Removing stuff
 ##### [[Git - Remove]]
 
+### Rename and moving stuff
+##### [[Git - Rename]]
+
 
