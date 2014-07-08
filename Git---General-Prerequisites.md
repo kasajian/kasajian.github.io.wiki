@@ -26,3 +26,6 @@ or
 or
 
         git config --global core.editor emacs
+
+4.  Set up merge tool:
+        git config --global merge.tool kdiff3
