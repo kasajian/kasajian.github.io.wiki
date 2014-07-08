@@ -25,4 +25,5 @@
 ### Rename and moving stuff
 ##### [[Git - Rename]]
 
-
+### Viewing History
+##### [[Git - History]]
