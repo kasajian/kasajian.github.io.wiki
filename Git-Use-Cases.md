@@ -1,2 +1,1 @@
-#### General Prerequisites
-[[Git - General Prerequisites]]
+### [[Git - General Prerequisites]]
