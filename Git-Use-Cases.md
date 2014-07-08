@@ -18,3 +18,8 @@
 
 ### What's changed?
 ##### [[Git - Diffs]]
+
+### Removing stuff
+##### [[Git - Remove]]
+
+
