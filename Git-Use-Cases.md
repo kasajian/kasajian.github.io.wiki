@@ -7,7 +7,7 @@
 ### Make a Git repository from another (remote) repository
 ##### [[Git - Clone and Pull Repository]]
 
-### Add new files to a repository
+### Add / Modify / Commit files to a repository
 ###### _and undoing changes prior to commit_
 ##### [[Git - Add new files]]
 
