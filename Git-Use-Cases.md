@@ -8,6 +8,7 @@
 ##### [[Git - Clone Repository]]
 
 ### Add new files to a repository
+###### _and undoing changes prior to commit_
 ##### [[Git - Add new files]]
 
 ### Modify an existing file in a repository
