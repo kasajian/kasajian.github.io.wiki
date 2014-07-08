@@ -13,5 +13,5 @@
 ### Modify an existing file in a repository
 ##### [[Git - Modify files]]
 
-### The five stages of a file
+### Status of a repository and the five stages of a file
 ##### [[Git - The stages of a file]]
