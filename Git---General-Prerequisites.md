@@ -5,13 +5,24 @@
         git config --global user.name "Your Name Comes Here"
         git config --global user.email you@yourdomain.example.com
 
-3. Set up Editor.  Do one of these.  Pick your favorite:
+3. Set up Editor.  Pick your favorite:
 
-OS X:
+- OS X:
+
         git config --global --add core.editor "open -W -e -n"
-Windows:
-        git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+- Windows:
 
-Other:
+        git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+or
+
+        git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+
+- Generic:
+
         git config --global core.editor "vi"
+or
+
+        git config --global core.editor 'vim'
+or
+
         git config --global core.editor emacs
