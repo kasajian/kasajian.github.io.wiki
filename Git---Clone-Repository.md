@@ -1,4 +1,4 @@
- git clone http://github.com/schacon/simplegit-progit.git
+        git clone https://github.com/kasajian/kasajian.github.io.wiki.git
 
 ***
 ##### References
