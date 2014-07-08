@@ -6,7 +6,7 @@
 
 ### Make a Git repository from another (remote) repository
 ###### _and get latest_
-##### [[Git - Clone and Pull Repository]]
+##### [[Git - Clone / Pull / Fetch Repository]]
 
 ### Add / Modify / Commit files to a repository
 ###### _and undoing changes prior to commit_
