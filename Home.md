@@ -1,13 +1,4 @@
 # Welcome to the kasajian.github.io wiki!
-## the place for _cool_ **stuff**
+## *the place for cool stuff*
 
-* star
-+ plus
-- minus
- code
-- - -
-[GitHub]
-
-[[wow]]
-
- 
+- [[Git Use Cases]]
