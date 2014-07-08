@@ -1,0 +1,32 @@
+#### Create a new branch:
+
+    git branch experimental
+
+#### List branches (the asterisk marks the branch you are currently on):
+
+    git branch
+
+#### Switch to the experimental branch:
+
+    git checkout experimental
+
+#### Make changes, and edit.  Then switch back to master and merge:
+
+    git checkout master
+    git merge experimental
+
+If there's conflicts, markers will be left in the files.  type `git diff` to see
+
+#### To delete the experimental branch:
+
+    git branch -d experimental
+
+will only delete it if the changes are in the current branch.
+
+#### To delete a branch just to throw it away without merging it, use:
+
+    git branch -D crazy-idea-branch
+
+***
+##### References
+* [[Git Use Cases]]
