@@ -10,6 +10,7 @@ If you accidentally added a file to git, and wish to remove it only from git, bu
     git rm --cached (filename)
 
 Using wild-cards with rm requires backslash.  eg.:
+
     git rm log/\*.log
     git rm \*~
 
