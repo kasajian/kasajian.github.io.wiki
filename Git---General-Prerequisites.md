@@ -37,3 +37,6 @@
         git config --global color.status auto
         git config --global color.branch auto
 
+***
+##### References
+* [[Git Use Cases]]
