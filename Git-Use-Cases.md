@@ -7,7 +7,19 @@
 ### Make a Git repository from another (remote) repository
 ##### [[Git - Clone Repository]]
 
-### Add new files to an existing repository
+### Add new files to a repository
 ##### [[Git - Add new files]]
+
+### Modify an existing file in a repository
+##### [[Git - Modify files]]
+
+### Status of a repository and the five stages of a file
+##### [[Git - The stages of a file]]
+
+### What's changed?
+##### [[Git - Diffs]]
+
+### Removing stuff
+##### [[Git - Remove]]
 
 
