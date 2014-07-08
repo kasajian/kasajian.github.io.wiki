@@ -1,5 +1,5 @@
 # Welcome to the kasajian.github.io wiki!
-## the place for _cool _**stuff**
+## the place for _cool_ **stuff**
 
 * star
 + plus
