@@ -1,5 +1,4 @@
 #### To see what's changed by not yet staged:
-
     git diff
 compares working directory with staging area.
 
