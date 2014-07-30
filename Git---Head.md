@@ -21,3 +21,7 @@ or
 
     git checkout master~2
 
+
+***
+##### References
+* [[Git Use Cases]]
