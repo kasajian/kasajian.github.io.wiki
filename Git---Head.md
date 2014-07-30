@@ -21,8 +21,21 @@ or
 
     git checkout master~2
 
-#### Move master branch to hash
+#### Move master branch to hash or branch
+    git checkout master
+    git reset <hash>
+or
+
+    git checkout master
+    git reset bugFix
+or
+
     git branch -f master <hash>
+or
+
+    git branch -f master bugFix
+
+
 
 ***
 ##### References
