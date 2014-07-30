@@ -21,7 +21,7 @@
 ### What's changed?
 ##### [[Git - Diffs]]
 
-### Removing stuff
+### Removing and Reversing stuff
 ##### [[Git - Remove]]
 
 ### Rename and moving stuff
