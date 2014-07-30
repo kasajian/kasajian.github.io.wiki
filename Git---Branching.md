@@ -27,6 +27,14 @@ will only delete it if the changes are in the current branch.
 
     git branch -D crazy-idea-branch
 
+## Example Workflows:
+#### Branch to fix a bug then merge:
+    git branch bug111
+    git checkout bug111
+    git checkout master
+    git merge bug111
+
+
 ***
 ##### References
 * [[Git Use Cases]]
