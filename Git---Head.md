@@ -18,5 +18,6 @@ or
 #### Checkout grand-parent of a master
     git checkout master^^
 or
+
     git checkout master~2
 
