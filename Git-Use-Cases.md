@@ -36,5 +36,5 @@
 ### Branching
 ##### [[Git - Branching]]
 
-### Moving Head
+### Moving Head and Branches
 ##### [[Git - Head]]
