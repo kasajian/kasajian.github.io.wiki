@@ -1,3 +1,4 @@
+## Removing stuff
     git rm <files>
     commit
 
@@ -13,6 +14,13 @@ Using wild-cards with rm requires backslash.  eg.:
 
     git rm log/\*.log
     git rm \*~
+
+## Reversing stuff
+
+### Moving current branch back one commit
+   git reset HEAD~
+
+   git revert
 
 
 ***
