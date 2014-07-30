@@ -34,6 +34,12 @@ will only delete it if the changes are in the current branch.
     git checkout master
     git merge bug111
 
+#### Branch to fix a bug then rebase:
+    git branch bug111
+    git checkout bug111
+    git checkout master
+    git rebase bug111
+
 
 ***
 ##### References
