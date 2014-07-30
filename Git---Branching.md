@@ -31,14 +31,15 @@ will only delete it if the changes are in the current branch.
 #### Branch to fix a bug then merge:
     git branch bug111
     git checkout bug111
+    git commit
     git checkout master
     git merge bug111
 
 #### Branch to fix a bug then rebase:
     git branch bug111
     git checkout bug111
-    git checkout master
-    git rebase bug111
+    git commit
+    git rebase master
 
 
 ***
