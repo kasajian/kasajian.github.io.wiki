@@ -40,6 +40,12 @@ will only delete it if the changes are in the current branch.
     git checkout bug111
     git commit
     git rebase master
+
+To move master to the end (i.e. bug111), use one of the following:
+    git checkout master
+    git reset bug111
+or
+
     git branch -f master bug111
 
 ***
