@@ -1,3 +1,6 @@
+Try the workflows at:
+http://pcottle.github.io/learnGitBranching/?NODEMO
+
 ### General Prerequisites
 ##### [[Git - General Prerequisites]]
 
