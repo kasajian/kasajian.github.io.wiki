@@ -40,7 +40,7 @@ will only delete it if the changes are in the current branch.
     git checkout bug111
     git commit
     git rebase master
-
+    git branch -f master bug111
 
 ***
 ##### References
