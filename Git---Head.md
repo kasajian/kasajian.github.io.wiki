@@ -5,12 +5,14 @@
 #### Checkout parent of a commit
     git checkout <hash>^
 or
+
     git checkout <hash>~1
 
 
 #### Checkout grand-parent of a commit
     git checkout <hash>^^
 or
+
     git checkout <hash>~2
 
 #### Checkout grand-parent of a master
