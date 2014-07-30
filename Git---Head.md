@@ -21,6 +21,8 @@ or
 
     git checkout master~2
 
+#### Move master branch to hash
+    git branch -f master <hash>
 
 ***
 ##### References
