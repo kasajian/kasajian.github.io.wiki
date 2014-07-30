@@ -17,10 +17,14 @@ Using wild-cards with rm requires backslash.  eg.:
 
 ## Reversing stuff
 
-### Moving current branch back one commit
+### Moving current local branch back one commit
    git reset HEAD~
 
-   git revert
+
+## Reverting stuff
+
+### Moving remote branch back one commit
+   git revert HEAD
 
 
 ***
