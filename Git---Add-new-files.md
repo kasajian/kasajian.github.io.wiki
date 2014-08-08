@@ -9,7 +9,7 @@ This is the same procedure as for modifying existing files in a repository.
 
     git commit -m "A message about your changes"
 
-After doing an add (but not commit), if you change your mind, see how to undo:
+After doing an add (but not commit), if you change your mind, see undo section:
 [[Git - Remove]]
 
 ***
