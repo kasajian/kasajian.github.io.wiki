@@ -7,6 +7,7 @@
      git fetch
 
 `git pull` is the same as:
+
     git fetch
     git merge origin/master
 
