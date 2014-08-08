@@ -57,7 +57,7 @@ or to amend it:
 ### Moving current local branch back one commit
     git reset HEAD~
 
-git reset will move HEAD and the current branch back to wherever you specify, abandoning any commits that may be left behind. This is useful to undo a commit that you no longer need.
+`git reset` will move HEAD and the current branch back to wherever you specify, abandoning any commits that may be left behind. This is useful to undo a commit that you no longer need.
 This command is normally used with one of three flags: "--soft", "--mixed", and "--hard".  The soft and mixed flags deal with what to do with the work that was inside the commit after you reset, and you can read about it [here](http://git-scm.com/2011/07/11/reset.html)
 
 Never use git reset to abandon commits that have already been pushed and merged into the origin
