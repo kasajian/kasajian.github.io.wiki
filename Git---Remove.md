@@ -1,3 +1,8 @@
+## Reset and sync local repository with remote branch
+    git fetch origin
+    git reset --hard origin/master
+    git clean -f -d
+
 ## Removing stuff
     git rm <files>
     commit
