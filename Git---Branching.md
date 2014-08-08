@@ -49,6 +49,12 @@ or
 
     git branch -f master bug111
 
+#### Branch to fix a bug then rebase:
+Hand-pick each line of the files to be merged, bypass Git from getting involved in the merge process:
+    git checkout master
+    git difftool local-branch HEAD
+
+
 ***
 ##### References
 * [[Git Use Cases]]
