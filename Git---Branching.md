@@ -19,7 +19,10 @@ Creating branches just creates a new tag pointing to the currently checked out c
     git checkout master
     git merge experimental
 
-If there's conflicts, markers will be left in the files.  type `git diff` to see
+If there's conflicts, markers will be left in the files.  type `git diff` to see.
+
+`git merge` will create a new commit with two parents. The resulting commit snapshot will have the all of the work that has been done in both branches.
+If there was no divergence between the two commits, git will do a "fast-forward" method merge.
 
 #### To delete the experimental branch:
 
