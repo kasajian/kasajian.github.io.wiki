@@ -1,6 +1,7 @@
 #### Create a new branch:
 
     git branch experimental
+Creating branches just creates a new tag pointing to the currently checked out commit.
 
 #### List branches (the asterisk marks the branch you are currently on):
 
