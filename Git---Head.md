@@ -1,19 +1,19 @@
-#### Checkout a commit using a hash
-    git checkout <hash>
+#### Checkout a commit using a commit Id
+    git checkout <commit Id>
 
 
 #### Checkout parent of a commit
-    git checkout <hash>^
+    git checkout <commit Id>^
 or
 
-    git checkout <hash>~1
+    git checkout <commit Id>~1
 
 
 #### Checkout grand-parent of a commit
-    git checkout <hash>^^
+    git checkout <commit Id>^^
 or
 
-    git checkout <hash>~2
+    git checkout <commit Id>~2
 
 #### Checkout grand-parent of a master
     git checkout master^^
@@ -21,16 +21,16 @@ or
 
     git checkout master~2
 
-#### Move master branch to hash or branch
+#### Move master branch to commit Id or branch
     git checkout master
-    git reset <hash>
+    git reset <commit Id>
 or
 
     git checkout master
     git reset bugFix
 or
 
-    git branch -f master <hash>
+    git branch -f master <commit Id>
 or
 
     git branch -f master bugFix
