@@ -34,6 +34,8 @@ will only delete it if the changes are in the current branch.
 
     git branch -D crazy-idea-branch
 
+`-D` delete a branch irrespective of its merged status.
+
 ## Example Workflows:
 #### Branch to fix a bug then merge:
     git branch bug111
