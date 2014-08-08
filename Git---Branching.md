@@ -11,6 +11,9 @@ Creating branches just creates a new tag pointing to the currently checked out c
 
     git checkout experimental
 
+#### Create branch and check it out with a single command:
+    git checkout -b branchname
+
 #### Make changes, and edit.  Then switch back to master and merge:
 
     git checkout master
