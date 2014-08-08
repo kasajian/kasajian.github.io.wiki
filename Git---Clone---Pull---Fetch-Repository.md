@@ -6,7 +6,7 @@
 ##### To update the local repository (but not working files):
      git fetch
 
-`git pull` is the same as:
+######`git pull` is the same as:
 
     git fetch
     git merge origin/master
