@@ -36,6 +36,9 @@ will only delete it if the changes are in the current branch.
 
 `-D` delete a branch irrespective of its merged status.
 
+#### Rebase and Squash commits
+    http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
 ## Example Workflows:
 #### Branch to fix a bug then merge:
     git branch bug111
