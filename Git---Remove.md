@@ -18,7 +18,7 @@ Using wild-cards with rm requires backslash.  eg.:
     git reset --hard origin/master
     git clean -f -d
 
-##### Undo
+## Undo
 ###### After doing an `add` (but not commit), if you change your mind, you can issue:
 
     git reset HEAD <file>
@@ -71,6 +71,17 @@ Unlike 'checkout', 'reset' will move both HEAD and the current branch to the des
 
 To undo commits that have already been pushed and shared with the team, we cannot use the git reset command. Instead, we have to use git revert.
 git revert will create a new commit that will undo all of the work that was done in the commit you want to revert.
+
+## Refreshing a repository after changing line endings
+    git add . -u
+    git commit -m "Saving files before refreshing line endings"
+
+    git rm --cached -r .
+
+    git reset --hard
+
+    git add .
+    git commit -m "Normalize all the line endings"
 
 
 ***
