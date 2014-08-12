@@ -44,6 +44,8 @@ Close the editor.   Git will do stuff then prompt you again to write a comment t
 
 Then you can do the fetch/pull/push
 
+Source: http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
 ***
 ##### References
 * [[Git Use Cases]]
