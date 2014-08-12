@@ -48,9 +48,8 @@ Another way - forgot something in the last commit:
 
       git reset HEAD^
 
-or to amend it:
+or to fix the last commit message:
 
-      git commit --amend
 
 ## Reversing stuff
 
