@@ -37,12 +37,7 @@ will only delete it if the changes are in the current branch.
 `-D` delete a branch irrespective of its merged status.
 
 #### Rebase and Squash commits
-    See [[Git - Push]]
-    See:
-    [[Git - Push]]
-[[Git---Push]]
-[[Git---Push|xxx]]
-[[xxx|Git---Push]]
+    See [[Git Push|Git---Push]]
 
 
 
