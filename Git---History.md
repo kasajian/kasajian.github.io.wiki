@@ -14,6 +14,12 @@
 #### Custom format:
      git log --pretty=format:"%h - %an, %ar : %s"
 
+### Common commands:
+
+    git log --graph --oneline --decorate --date-order
+
+    git log --graph --oneline --decorate --date-order --no-merges 
+
 ***
 ##### References
 * [[Git Use Cases]]
