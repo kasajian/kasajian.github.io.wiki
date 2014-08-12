@@ -15,7 +15,7 @@
      git log --pretty=format:"%h - %an, %ar : %s"
 
 #### Last 5 commits:
-git log --oneline HEAD~5..HEAD
+     git log --oneline HEAD~5..HEAD
 
 ### Common commands:
 
