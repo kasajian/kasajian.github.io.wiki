@@ -38,9 +38,7 @@ will only delete it if the changes are in the current branch.
 
 #### Rebase and Squash commits
     See
-
-[[Git Push|Git---Push]]
-[[Git---Push]]
+    [[Git---Push]]
 
 
 ## Example Workflows:
