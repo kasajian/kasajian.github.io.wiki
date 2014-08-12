@@ -14,6 +14,9 @@
 #### Custom format:
      git log --pretty=format:"%h - %an, %ar : %s"
 
+#### Last 5 commits:
+git log --oneline HEAD~5..HEAD
+
 ### Common commands:
 
     git log --graph --oneline --decorate --date-order
