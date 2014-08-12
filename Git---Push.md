@@ -14,6 +14,33 @@ Reference `<url-to-remote>` can look something like this:
 
     https://github.com/<username>/<repository name>.git
 
+
+### Push changes after a bunch of commits.
+After you've made a bunch of commits on the master branch, and you want to push back to origin, just type
+
+    git push
+
+If you want squash all of your local commits into a single commit before a push, do this:
+
+    git rebase -i origin/master
+
+Replace origin/master to the commit id you want to start from.
+
+Git will then prompt you with an editor twice.  The first, you'll see a list of your commits, like this:
+    pick 01d1124 ....
+    pick 6340aaa ...
+    pick ebfd367 ...
+    pick 30e0ccb ...
+
+They are listed top to bottom in chronological order.  Change all but the first 'pick' to 'squash'.  It will end up looking lie this:
+    pick 01d1124 ....
+    squash 6340aaa ...
+    squash ebfd367 ...
+    squash 30e0ccb ...
+
+Close the editor.   Git will do stuff then prompt you again to write a comment that represents all the commits.
+
+
 ***
 ##### References
 * [[Git Use Cases]]
