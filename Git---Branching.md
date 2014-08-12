@@ -38,6 +38,8 @@ will only delete it if the changes are in the current branch.
 
 #### Rebase and Squash commits
     See [[Git - Push]]
+    See:
+    [[Git - Push]]
     http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
 
 ## Example Workflows:
