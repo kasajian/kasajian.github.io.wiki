@@ -40,6 +40,12 @@ will only delete it if the changes are in the current branch.
     See [[Git - Push]]
     See:
     [[Git - Push]]
+[[Git---Push]]
+[[Git---Push|xxx]]
+[[xxx|Git---Push]]
+
+
+
     http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
 
 ## Example Workflows:
