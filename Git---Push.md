@@ -20,19 +20,21 @@ After you've made a bunch of commits on the master branch, and you want to push 
 
     git push
 
-If you want squash all of your local commits into a single commit before a push, do this:
+If you want squash all of your local commits into a single commit before a push, do this before doing a fetch or pull.
 
     git rebase -i origin/master
 
 Replace origin/master to the commit id you want to start from.
 
 Git will then prompt you with an editor twice.  The first, you'll see a list of your commits, like this:
+
     pick 01d1124 ....
     pick 6340aaa ...
     pick ebfd367 ...
     pick 30e0ccb ...
 
 They are listed top to bottom in chronological order.  Change all but the first 'pick' to 'squash'.  It will end up looking lie this:
+
     pick 01d1124 ....
     squash 6340aaa ...
     squash ebfd367 ...
@@ -40,6 +42,7 @@ They are listed top to bottom in chronological order.  Change all but the first 
 
 Close the editor.   Git will do stuff then prompt you again to write a comment that represents all the commits.
 
+Then you can do the fetch/pull/push
 
 ***
 ##### References
