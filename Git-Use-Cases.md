@@ -28,6 +28,9 @@ Try the workflows at:
 ### Removing, Reversing and Reverting stuff
 ##### [[Git - Remove]]
 
+### Recovering lost commits
+##### [[Git - Lost and Found]]
+
 ### Rename and moving stuff
 ##### [[Git - Rename]]
 
