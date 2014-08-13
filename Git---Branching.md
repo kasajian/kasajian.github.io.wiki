@@ -36,6 +36,14 @@ will only delete it if the changes are in the current branch.
 
 `-D` delete a branch irrespective of its merged status.
 
+#### To rename a local branch
+
+    git branch -m <old_name> <new_name>
+
+#### to rename a branch on remote
+
+    git push origin origin/<old_name>:refs/heads/<new_name> :<old_name>
+
 #### Rebase and Squash commits
 See [[Git---Push]]
 
