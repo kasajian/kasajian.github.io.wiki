@@ -47,6 +47,22 @@ will only delete it if the changes are in the current branch.
 #### Rebase and Squash commits
 See [[Git---Push]]
 
+#### Publish / Unpublish branch
+Publish:    
+
+    git push -u origin <branch_to_publish>
+    
+Unpublish
+
+    git push origin :<branch_to_publish>
+
+or
+
+    git push origin --delete <branch_to_publish>
+
+
+
+
 ## Example Workflows:
 #### Branch to fix a bug then merge:
     git branch bug111
