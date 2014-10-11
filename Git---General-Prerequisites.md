@@ -30,6 +30,7 @@
 4. Set up merge tool:
 
         git config --global merge.tool kdiff3
+--        git config --global diff.tool kdiff3
 
 5. Color Options:
 
