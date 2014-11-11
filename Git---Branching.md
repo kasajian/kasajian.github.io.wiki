@@ -92,6 +92,18 @@ Hand-pick each line of the files to be merged, bypass Git from getting involved 
     git difftool local-branch HEAD
 
 
+#### Determine the common ancestor of two branches (say, release and master)
+    git merge-base release master
+
+
+#### Determine which branch contains a commit
+    git branch --contains <commit>
+or
+    git reflow show --all | grep <commit>
+
+
+
+
 ***
 ##### References
 * [[Git Use Cases]]
