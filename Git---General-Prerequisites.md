@@ -28,7 +28,7 @@
 
         `git config --global core.editor emacs`
 
-4. Set up merge tool:
+4. Set up diff and merge tools:
 
         git config --global diff.tool winmerge
         git config --global difftool.prompt false
