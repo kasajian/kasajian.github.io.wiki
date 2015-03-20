@@ -11,6 +11,7 @@
  - OS X:
 
       `git config --global --add core.editor "open -W -e -n"`
+
  - Windows:
 
       `git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
@@ -29,8 +30,14 @@
 
 4. Set up merge tool:
 
-        git config --global merge.tool kdiff3
---        git config --global diff.tool kdiff3
+        git config --global diff.tool winmerge
+        git config --global difftool.prompt false
+        git config --global difftool.winmerge.cmd "WinMergeU.exe -r -u -e -dl Local -dr Remote \"$LOCAL\" \"$REMOTE\""
+
+        git config --global merge.tool winmerge
+        git config --global mergetool.prompt false
+        git config --global mergetool.winmerge.trustExitCode true
+        git config --global mergetool.winmerge.cmd "WinMergeU.exe -r -u -e -dl Local -dr Remote \"$LOCAL\" \"$REMOTE\" \"$BASE\" \"$MERGED\""
 
 5. Color Options:
 
