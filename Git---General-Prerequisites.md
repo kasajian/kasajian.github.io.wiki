@@ -48,6 +48,9 @@
         git config --global color.status auto
         git config --global color.branch auto
 
+        git config --global color.status.untracked "red bold"
+        git config --global color.status.added "green bold"
+        git config --global color.status.changed "magenta bold"
 ***
 ##### References
 * [[Git Use Cases]]
