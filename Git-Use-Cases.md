@@ -3,7 +3,7 @@ Try the workflows at:
 * http://www.wei-wang.com/ExplainGitWithD3/
 
 ### Quick: Common commands
-#### [[Git. Very Common and Very Commands]]
+#### [[Git. Very Common and Very Commands]] 
 
 ### General Prerequisites
 ##### [[Git - General Prerequisites]]
