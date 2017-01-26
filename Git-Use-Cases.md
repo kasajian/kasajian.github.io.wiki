@@ -2,6 +2,9 @@ Try the workflows at:
 * http://pcottle.github.io/learnGitBranching/?NODEMO
 * http://www.wei-wang.com/ExplainGitWithD3/
 
+### Quick: Common commands
+#### [[Git - Common Commands]]
+
 ### General Prerequisites
 ##### [[Git - General Prerequisites]]
 
