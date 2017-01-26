@@ -1,4 +1,10 @@
 # Very Common Commands
+### Init a repository where the git files are stored somewhere other than the .git folder
+    git init --separate-git-dir ./git
+
+# Very Uncommon Commands
+
+# Other 
 
 git init --separate-git-dir C:\r\git
 git push --all origin -u
