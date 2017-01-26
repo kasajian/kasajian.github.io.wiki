@@ -1,3 +1,5 @@
+# Very Common Commands
+
 git init --separate-git-dir C:\r\git
 git push --all origin -u
 
