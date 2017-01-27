@@ -37,10 +37,10 @@ Reference `<url-to-remote>` can look something like this:
 
 
 # Very Uncommon Workflows
-###### Init a repository where the git files are stored somewhere other than the .git folder
+##### Init a repository where the git files are stored somewhere other than the .git folder
     git init --separate-git-dir ./git
 
-###### Push all local branches, including ones that aren't tracked
+##### Push all local branches, including ones that aren't tracked
     git push --all origin -u
 
 ##### I'm on a private branch.  master is behind origin.  I want to switch to master and pull latest but for performance reasons, I don't want the working directory to switch to a stale master only to be immediately replaced with what's on origin.
@@ -48,10 +48,10 @@ Reference `<url-to-remote>` can look something like this:
     git fetch
     git checkout -B master origin/master
 
-###### I'm on master, and I want to squash all of my local commits into a single commit before doing a push, before doing a fetch or pull:
+##### I'm on master, and I want to squash all of my local commits into a single commit before doing a push, before doing a fetch or pull:
     git rebase -i origin/master
 
-###### Locate the Commit in question:
+##### Locate the Commit in question:
     git reflog
 or
 
