@@ -51,7 +51,8 @@
     git fetch
     git checkout -B master origin/master
 
-##### I'm on master, and I want to squash all of my local commits into a single commit before doing a push, before doing a fetch or pull:
+##### I'm on master, and I want to squash all of my local commits into a single commit before doing a push.
+###### before doing a fetch or pull:
     git rebase -i origin/master
 
 ##### Locate the Commit in question:
