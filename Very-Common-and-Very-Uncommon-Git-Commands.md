@@ -1,6 +1,4 @@
-# Very Common Commands
-
-## Very Common Workflows
+# Very Common Workflows
 ##### I'm in a folder tree that I want to use with git.  From the root I initialize:
     git init
 
@@ -38,16 +36,26 @@ Reference `<url-to-remote>` can look something like this:
 
 
 
-# Very Uncommon Commands
+# Very Uncommon Workflows
 ###### Init a repository where the git files are stored somewhere other than the .git folder
     git init --separate-git-dir ./git
 
 ###### Push all local branches, including ones that aren't tracked
     git push --all origin -u
 
+##### I'm on a private branch.  master is behind origin.  I want to switch to master and pull latest but for performance reasons, I don't want the working directory to switch to a stale master only to be immediately replaced with what's on origin.
+###### While in the other branch:
+    git fetch
+    git checkout -B master origin/master
+
 ###### I'm on master, and I want to squash all of my local commits into a single commit before doing a push, before doing a fetch or pull:
     git rebase -i origin/master
 
+###### Locate the Commit in question:
+    git reflog
+or
+
+    git fsck --lost-found
 
 
 # Other 
@@ -67,35 +75,8 @@ Reference `<url-to-remote>` can look something like this:
 
 
 
+# unsorted
 
-
-git fetch origin
-git reset --hard origin/master
-git clean -f -d
-
-
-git commit
-git add forgotten_file
-git commit --amend
-
-
-git reset --soft HEAD^
-git add forgot.txt these.txt files.txt
-git commit
-
-
-  git reset HEAD^
-
-
-Git Lost and Found
-
-#### Locate the Commit in question:
-
-    git reflog
-
-or
-
-    git fsck --lost-found
 
 To immediately apply it back onto your current branch, do:
 
