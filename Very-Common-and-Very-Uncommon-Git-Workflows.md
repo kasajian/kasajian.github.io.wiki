@@ -1,4 +1,4 @@
-This page assumes the reader is an experienced user of git.
+### This page assumes the reader is an experienced user of git.
 
 # Very Common Workflows
 ##### I'm in a folder tree that I want to use with git.  From the root I initialize:
