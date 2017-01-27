@@ -25,8 +25,6 @@
 ###### this moves all the files in the commit to the workspace and moves the head to the parent commit
      git reset --soft HEAD^
 
-
-
 ##### Connect a local-only repository to a remote repository:
     git remote add origin <url-to-remote>
     git push -u origin master
@@ -37,7 +35,12 @@
 ##### Delete all files not tracked with git.  Result should be like a fresh clone:
     git clean -xfd
 
-
+##### I want to squash and merge from my bugfix branch onto master:
+     git checkout master
+     git merge --squash bugfix
+     git commit
+######This will take all the commits from the bugfix branch, squash them into one commit and then merge it with your master branch.
+######If you want to keep references to the old commit messages you can write git commit (without -m param) and you will get to modify a drafted commit message containing all commit messages that you squashed
 
 # Very Uncommon Workflows
 ##### Init a repository where the git files are stored somewhere other than the .git folder:
@@ -93,6 +96,11 @@ or
 
     git reflow show --all | grep <commit>
 
+# Animated workflow demos
+#####Try the animated workflows at:
+* http://pcottle.github.io/learnGitBranching/?NODEMO
+* http://www.wei-wang.com/ExplainGitWithD3/
+
 
 # Other 
 
@@ -105,4 +113,6 @@ or
 >>>>>'commit' --> Unmodified
 >>>>>>'remove' --> Untracked
 
-
+***
+##### References
+* [[Git Use Cases]]
