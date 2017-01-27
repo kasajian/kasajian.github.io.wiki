@@ -1,5 +1,43 @@
 # Very Common Commands
 
+## Very Common Workflows
+##### I'm in a folder tree that I want to use with git.  From the root I initialize:
+    git init
+
+##### I want to see what changes I've made.
+    git status -uall
+
+##### I want to see a diff of the changes I've made, before staging.
+    git difftool -d
+
+##### After making some changes, I want to stage and commit the changes locally.
+    git add -A
+    git commit -m "Stuff I just did comment"
+
+##### I want to see a diff of the changes I've made, after staging.
+    git difftool -d --cached
+
+##### After making some changes, amend the last local-only commit to include the changes:
+    git commit --amend
+
+##### Undo the last local-only commit
+###### this moves all the files in the commit to the workspace and moves the head to the parent commit.
+     git reset --soft HEAD^
+
+
+
+##### Connect a local-only repository to a remote repository:
+    git remote add origin <url-to-remote>
+    git push -u origin master
+
+Reference `<url-to-remote>` can look something like this:
+    https://github.com/<username>/<repository name>.git
+
+##### Delete all files not tracked with git.  Result should be like a fresh clone.
+    git clean -xfd
+
+
+
 # Very Uncommon Commands
 ###### Init a repository where the git files are stored somewhere other than the .git folder
     git init --separate-git-dir ./git
@@ -7,40 +45,18 @@
 ###### Push all local branches, including ones that aren't tracked
     git push --all origin -u
 
+###### I'm on master, and I want to squash all of my local commits into a single commit before doing a push, before doing a fetch or pull:
+    git rebase -i origin/master
+
+
+
 # Other 
 ######`git pull` is the same as:
     git fetch
     git merge origin/master
 
-##### To rebase instead of merge during a pull:
-     git pull --rebase
 
-
-git add -A
-
-git commit -m 
-
-
-### Push an existing repository from the command line
-
-    git remote add origin <url-to-remote>
-    git push -u origin master
-
-
-Reference `<url-to-remote>` can look something like this:
-
-    https://github.com/<username>/<repository name>.git
-
-
-If you want squash all of your local commits into a single commit before a push, do this before doing a fetch or pull.
-
-    git rebase -i origin/master
-
-
-http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
-
-
-Git The stages of a file
+######Git The stages of a file
 
 >Untracked
 >>'add' --> Unmodified
@@ -49,10 +65,8 @@ Git The stages of a file
 >>>>>'commit' --> Unmodified
 >>>>>>'remove' --> Untracked
 
-Viewing the status of a repository using:
-        git status -uall
 
-git diff --cached
+
 
 
 git fetch origin
