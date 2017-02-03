@@ -82,10 +82,10 @@ or
     git log -S 'populate_database' --all
 
 ##### Publish / Unpublish branch
-###### publish:
+###### publish / send branch to remote:
     git push -u origin <branch_to_publish>
 
-###### unpublish:
+###### unpublish / delete a remote branch:
     git push origin :<branch_to_publish>
 or
 
