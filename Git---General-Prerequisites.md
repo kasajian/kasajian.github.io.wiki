@@ -53,7 +53,7 @@
         git config --global color.status.changed "magenta bold"
 
 
-6. type c:\home\.gitconfig
+6. type c:\home\\.gitconfig
 
         [alias]
         logs = log --graph --pretty=format:"%C(magenta)%h%Creset_%C(red)%d%Creset_%s_%C(green)(%cd)_%C(cyan)<%an>%Creset" --date=local
