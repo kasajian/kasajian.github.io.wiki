@@ -5,7 +5,7 @@
     git init
 
 ##### I want to see what changes I've made:
-    git status -uall
+    git status -u
 
 ##### I want to see a diff of the changes I've made, before staging:
     git difftool -d
