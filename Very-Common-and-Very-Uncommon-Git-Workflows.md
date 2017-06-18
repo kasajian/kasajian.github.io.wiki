@@ -42,9 +42,9 @@
      git merge --squash bugfix
      git commit...
 
-######This will take all the commits from the bugfix branch, squash them into one commit and then merge it with your master branch.
+This will take all the commits from the bugfix branch, squash them into one commit and then merge it with your master branch.
 
-######If you want to keep references to the old commit messages you can write git commit (without -m param) and you will get to modify a drafted commit message containing all commit messages that you squashed
+If you want to keep references to the old commit messages you can write git commit (without -m param) and you will get to modify a drafted commit message containing all commit messages that you squashed
 
 # Very Uncommon Workflows
 ##### Init a repository where the git files are stored somewhere other than the .git folder:
