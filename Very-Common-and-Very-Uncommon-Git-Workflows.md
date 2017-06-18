@@ -101,6 +101,7 @@ or
     git reflow show --all | grep <commit>
 
 # Animated workflow demos
+
 #####Try the animated workflows at:
 * http://pcottle.github.io/learnGitBranching/?NODEMO
 * http://www.wei-wang.com/ExplainGitWithD3/
@@ -108,7 +109,7 @@ or
 
 # Other 
 
-######The stages of a file in Git
+#####The stages of a file in Git
 
 >Untracked
 >>'add' --> Unmodified
