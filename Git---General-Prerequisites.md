@@ -54,7 +54,8 @@
 
 
 6. 
-git config --global alias.logs "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%an>%Creset --date=local"
+
+        git config --global alias.logs "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%an>%Creset --date=local"
 
 ***
 ##### References
