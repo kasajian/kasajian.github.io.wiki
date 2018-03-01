@@ -3,7 +3,7 @@
 This assumes git and git tools (differ, merger) are configured.  If not, see [[Git - General Prerequisites]]
 
 # Using a \\\\UNC file share as a git repository
-## Method 1. Create Repository in a file share and then clone in locally
+## Method 1. Create Repository in a file share and then clone it locally
 
 ### Let's create a new local directory we will clone into.
     C:\> mkdir MyRepos
