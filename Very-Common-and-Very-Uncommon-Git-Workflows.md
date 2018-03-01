@@ -118,8 +118,7 @@ or
 
 ### Try the animated workflows at:
 * http://pcottle.github.io/learnGitBranching/?NODEMO
-* http://www.wei-wang.com/ExplainGitWithD3/
-
+(not working) * http://www.wei-wang.com/ExplainGitWithD3/  
 
 # Other 
 
@@ -134,4 +133,5 @@ or
 
 ***
 ### References
+* [[Git Using File Share]]
 * [[Git Use Cases]]
