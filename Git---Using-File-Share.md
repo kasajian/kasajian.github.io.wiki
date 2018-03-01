@@ -80,7 +80,7 @@ Now create a bare repository and return
     popd
 
 ### Let's connect the local to the remote repository
-    C:\MyRepos> git remote add origin file:////fserver/r/mygame.git
+    C:\MyRepos\mygame> git remote add origin file:////fserver/r/mygame.git
 
     C:\MyRepos\mygame> git push --set-upstream origin master
     Counting objects: 3, done.
