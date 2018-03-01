@@ -133,5 +133,5 @@ or
 
 ***
 ### References
-* [[Git Using File Share]]
+* [[Git - Using File Share]]
 * [[Git Use Cases]]
