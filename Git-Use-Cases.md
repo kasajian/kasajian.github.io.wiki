@@ -16,7 +16,7 @@ Try the workflows at:
 ##### [[Git - Clone / Pull / Fetch Repository]]
 
 ### Make a local dir a git repository and push it to a \\\\UNC file share 
-##### [[Git - Using file Share]]
+##### [[Git - Using File Share]]
 
 ### Add / Modify / Commit files to a repository
 ###### _and undoing changes prior to commit_
