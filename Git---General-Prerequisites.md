@@ -69,7 +69,7 @@
 
     git may also use environment variables:
 
-        set HTTP_PROXY=http://0.0.0.0:443
+        set HTTP_PROXY=http://11.22.88.99:80
 
     to tell git to bypass the proxy server for certain remotes on a per-repository basis, replace "origin" with the name of the remote:
 
