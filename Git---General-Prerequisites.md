@@ -63,13 +63,13 @@
 
 8.  Proxy set up:
 
-        git config --global http.proxy http://11.22.88.99:80
+        git config --global http.proxy http://127.0.0.1:9000
 
     to access internet git sites through a proxy server.
 
     git may also use environment variables:
 
-        set HTTP_PROXY=http://11.22.88.99:80
+        set HTTP_PROXY=http://127.0.0.1:9000
 
     to tell git to bypass the proxy server for certain remotes on a per-repository basis, replace "origin" with the name of the remote:
 
