@@ -2,7 +2,7 @@
     git rm <files>
     commit
 
-If the file was modified, use `-f` is used to force removal.
+If the file was modified, use `-f` to force removal.
 
 If you accidentally added a file to git, and wish to remove it only from git, but not the disk, use:
 
