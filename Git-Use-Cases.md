@@ -42,6 +42,7 @@ Try the workflows at:
 
 ### Viewing History and Searching
 ##### [[Git History and Search]]
+[[Git History and Search]]
 
 ### Tagging / Labeling a commit
 ##### [[Git - Tagging]]
