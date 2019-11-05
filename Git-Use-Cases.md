@@ -41,8 +41,7 @@ Try the workflows at:
 ##### [[Git - Rename]]
 
 ### Viewing History and Searching
-##### [[Git History and Search]]
-[[Git History and Search]]
+##### [[Git - History and Search]]
 
 ### Tagging / Labeling a commit
 ##### [[Git - Tagging]]
