@@ -40,7 +40,7 @@ Try the workflows at:
 ### Rename and moving stuff
 ##### [[Git - Rename]]
 
-### Viewing History
+### Viewing History and Searching
 ##### [[Git - History]]
 
 ### Tagging / Labeling a commit
