@@ -30,9 +30,12 @@
 
 4. Set up diff and merge tools:
 
-        git config --global diff.tool winmerge
         git config --global difftool.prompt false
-        git config --global difftool.winmerge.cmd "WinMergeU.exe -r -u -e -dl Local -dr Remote \"$LOCAL\" \"$REMOTE\""
+
+        git config --global diff.tool winmerge
+        git config --global difftool.winmerge.cmd "WinMergeU.exe -r -u -dl Local -dr Remote \"$LOCAL\" \"$REMOTE\""
+        git config --global diff.tool w
+        git config --global difftool.w.cmd "WinMergeU.exe -r -u -dl Local -dr Remote \"$LOCAL\" \"$REMOTE\""
 
         git config --global merge.tool kdiff3
         git config --global mergetool.kdiff3.cmd "kdiff3 $BASE $LOCAL $REMOTE -o $MERGED"
@@ -61,6 +64,7 @@
 
         git config --global push.followTags true
 
+        git config --global alias.excluded "!git ls-files -v | grep h"
 
 7.  Do this to avoid 'SSL certificate problem: unable to get local issuer certificate'
 
