@@ -57,6 +57,11 @@
 
         git config --global alias.logs "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%an>%Creset --date=local"
 
+6.5  Common settings:
+
+        git config --global push.followTags true
+
+
 7.  Do this to avoid 'SSL certificate problem: unable to get local issuer certificate'
 
         git config --global http.sslVerify false
