@@ -3,8 +3,10 @@
 
 2. Introduce yourself:
 
-        git config --global user.name "Your Name Comes Here"
-        git config --global user.email you@yourdomain.example.com
+Use your own name and e-mail in place of 'dev' and 'dev@dev.com'.  Or you can leave them this way and configure name and e-mail local to each repository.
+
+        git config --global user.name dev
+        git config --global user.email dev@dev.com
 
 3. Set up Editor.  Pick your favorite:
 
@@ -59,6 +61,7 @@
 6. 
 
         git config --global alias.logs "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%an>%Creset --date=local"
+        git config --global alias.loge "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%ae>%Creset --date=local"
 
 6.5  Common settings:
 
