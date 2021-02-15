@@ -67,12 +67,12 @@ If you want to keep references to the old commit messages you can write git comm
     git push --all origin -u
 
 ### I'm on a private branch.  master is behind origin.
-#### I want to switch to master and pull latest but for performance reasons, I don't want the working directory to switch to a stale master only to be immediately replaced with the new stuff on on origin.
+#### I want to switch to master and pull latest but for performance reasons, I don't want the working directory to switch to a stale master only to be immediately replaced with the new stuff that's on origin.
 #### While in the other branch:
     git fetch
     git checkout -B master origin/master
 
-### I'm on master, and I want to squash all of my local commits since origin into a single commit  before doing a push.
+### I'm on master, and I want to squash all of my local commits since origin, into a single commit  before doing a push.
 #### before doing a fetch or pull:
     git rebase -i origin/master
 
@@ -85,17 +85,6 @@ or
 ### To rename a branch on remote:
     git push origin origin/<old_name>:refs/heads/<new_name> :<old_name>
 
-
-### Show commits that contain the provided string in the commit content itself.
-
-    git log -p --grep "nasty bug"
-
-### Show commits that contain the provided string in the commit content itself.
-
-    git log -p -S 'Date.new'
-
-### Show commits that contain the provided string in the commit content itself, through all branches:
-    git log -S 'populate_database' --all
 
 ### Publish / Unpublish branch
 #### publish / send branch to remote:
