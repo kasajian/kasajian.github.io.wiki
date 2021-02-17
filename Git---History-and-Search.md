@@ -50,6 +50,10 @@ Through all branches:
 
     git log --since=2014-09-03 --until=2014-12-31
 
+#### New commits between wip and master:
+
+    git log wip..master --oneline
+
 #### More:
 http://www.held.org.il/blog/2013/03/navigating-through-the-git-history-like-a-boss/
 
