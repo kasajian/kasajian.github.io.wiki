@@ -94,6 +94,14 @@ Hand-pick each line of the files to be merged, bypass Git from getting involved 
 
 #### Determine the common ancestor of two branches (say, release and master)
     git merge-base release master
+or
+
+    git merge-base master head
+
+
+
+#### Determine what commits are on the current branch by not master
+    git logs head --not master
 
 
 #### Determine which branch contains a commit
