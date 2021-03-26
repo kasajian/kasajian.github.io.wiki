@@ -99,9 +99,8 @@ or
     git merge-base master head
 
 
-
 #### Determine what commits are on the current branch by not master
-    git logs head --not master
+    git log head --not master
 
 
 #### Determine which branch contains a commit
@@ -110,6 +109,9 @@ or
 
     git reflow show --all | grep <commit>
 
+
+#### To show only commits on master (will give bad results if you have ff merges)
+    git logs --first-parent master
 
 
 
