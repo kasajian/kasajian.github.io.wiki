@@ -69,6 +69,10 @@ If you want to keep references to the old commit messages you can write git comm
 ### I'm on a private branch.  master is behind origin.
 #### I want to switch to master and pull latest but for performance reasons, I don't want the working directory to switch to a stale master only to be immediately replaced with the new stuff that's on origin.
 #### While in the other branch:
+    git fetch . origin/master:master
+
+which has the same affect as:
+
     git fetch
     git checkout -B master origin/master
 
