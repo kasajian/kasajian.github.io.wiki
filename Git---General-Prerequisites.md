@@ -69,8 +69,6 @@ Use your own name and e-mail in place of 'dev' and 'dev@dev.com'.  Or you can le
 
         git config --global push.followTags true
 
-        git config --global alias.excluded "!git ls-files -v | grep h"
-
 7.  Do this to avoid 'SSL certificate problem: unable to get local issuer certificate'
 
         git config --global http.sslVerify false
