@@ -59,9 +59,11 @@ Use your own name and e-mail in place of 'dev' and 'dev@dev.com'.  Or you can le
 
 
 6. 
-
-        git config --global alias.logs "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%an>%Creset --date=local"
-        git config --global alias.loge "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)<%ae>%Creset --date=local"
+	git config --global alias.l = log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)[%an]%Creset --date=local
+	git config --global alias.l2 = log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)[%ae]%Creset --date=local
+	git config --global alias.local-only = ! git branch -vv | grep -v origin/
+	git config --global alias.ignore-list = "! cd -- \"${GIT_PREFIX:-.}\" && git ls-files -v ${1:-.} | sed -n -e \"s,^[a-z] \\(.*\\)$,${GIT_PREFIX:-./}\\1,p\" && git status --ignored --porcelain ${1:-.} | sed -n -e \"s/^\\(\\!\\! \\)\\(.*\\)$/\\2/p\" #"
+	git config --global alias.b = branch --sort committerdate
 
 6.5  Common settings:
 
