@@ -52,11 +52,11 @@ Use your own name and e-mail in place of 'dev' and 'dev@dev.com'.  Or you can le
         git config --global color.diff auto
         git config --global color.status auto
         git config --global color.branch auto
+        git config --global color.branch.upstream "yellow"
 
         git config --global color.status.untracked "red bold"
         git config --global color.status.added "green bold"
         git config --global color.status.changed "magenta bold"
-
 
 6. 
         git config --global alias.l "log --graph --pretty=format:%C(auto)%h_%d%s_%C(green)(%cd)_%C(cyan)[%an]%Creset --date=local"
