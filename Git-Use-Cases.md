@@ -2,6 +2,9 @@ Try the workflows at:
 * http://pcottle.github.io/learnGitBranching/?NODEMO
 * http://www.wei-wang.com/ExplainGitWithD3/
 
+### How to check out same files locally that's in a PR
+##### [[How to check out same files locally that's in a PR]] 
+
 ### Very Common and Very Uncommon Git Workflows
 ##### [[Very Common and Very Uncommon Git Workflows]] 
 
