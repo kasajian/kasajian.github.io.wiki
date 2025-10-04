@@ -1,25 +1,46 @@
-When you’re evaluating someone else’s PR, it would be convenient to check-out the same set of files locally so you can use the Visual Studio / or Visual Studio Code, diff system to compare the changes.
+When you want to inspect exactly what changes are in a pull request (PR), but in your own locally working directory, as if those changes were local modified, you can use the procedure below.
 
-If the branch of the PR doesn’t have any back-merges from main, this is easy.  All you have to do is checked out their branch locally and then do a “mixed reset” to where they started, namely the comment just before their first commit.
+You will need to use the git command-line tool.
 
-However, if they had also did back-merges, this will also produce files from the back-merges, which you don’t want.  What you really want is the same exact files that you see in a PR, which is a diff between their branch and main.
+Assumptions for this examples:
 
-Here’s an example of how to do this.  Let’s assume their branch is called pr_branch, and the main branch is origin/main.
+- The private branch for your PR is (or will be): `MyFeature`
+- The code is to be eventually merged to the Dev branch, on the origin remote
 
-First, create a new throw-away branch for yourself. Let’s called it pr_temp
+There are three steps.
 
-    git checkout -B pr_temp origin/main
+First, checkout master locally:
 
-Next, create a patch file that contains the diff:
+`git checkout master`
 
-    git diff origin/main...pr_temp > pr_temp.patch
+Second, get the list of files that have changed, and put them in local temporary file: `x.out.txt`
 
-Make sure you use three dots.  You can specify a full path for pr_temp.patch if you want the file stored somewhere else.
+`git diff --name-only master...MyFeature > x.out.txt`
 
-Next, apply the patch to your local temporary branch:
+The three dots are important.
 
-    git apply pr_temp.patch
+Third step: now that we have the list of changed files stored in `x.out.txt`, let’s update the current workspace with versions of those files from the feature branch (`MyFeature`):
 
-(you can get rid of the file after this)
+That’s it.  In Visual Studio, you will now see see the changed files staged off of `master`.
 
-At this point, the files are checked-out and should appear in the changes view in Visual Studio.
+If you’re using git bash, you can actually combine steps 2 and 3 in a single command, and avoid creating the `x.out.txt` file.  Just do:
+
+`git checkout MyFeature -- $(git diff --name-only master...MyFeature)`
+
+### Alternative, using a Patch file
+
+Use the git diff command to create a patch containing all the changes
+
+`git diff master...MyFeature > x.out.patch`
+
+Again, make sure you use three dots.
+
+Now, checkout `master`, and then issue the git apply command:
+
+`git apply x.out.patch`
+
+### Using external diff tool
+
+If you have an external diff tool configured for git, such as [Beyond Compare](https://www.scootersoftware.com/kb/vcs#gitwindows), you can simply issue a git difftool command to see all the changes.  This step doesn’t change anything in your local git environment.  For the following command, “bc” is configured as the tool-name for Beyond Compare:
+
+`git difftool -d -t bc master...MyFeature`
