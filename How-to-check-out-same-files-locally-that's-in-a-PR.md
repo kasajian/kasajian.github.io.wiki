@@ -21,6 +21,8 @@ The three dots are important.
 
 Third step: now that we have the list of changed files stored in `x.out.txt`, let’s update the current workspace with versions of those files from the feature branch (`MyFeature`):
 
+`git checkout feature/MyFeature --pathspec-from-file=x.out.txt`
+
 That’s it.  In Visual Studio, you will now see see the changed files staged off of `master`.
 
 If you’re using git bash, you can actually combine steps 2 and 3 in a single command, and avoid creating the `x.out.txt` file.  Just do:
