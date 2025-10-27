@@ -22,6 +22,9 @@ These two commands are probably used 100 times more than any other command.
 ### I want to see if anything on my branch does not exist on master
     git branch --merged master
 
+### I want to see all local branches that have been fully merged into the main branch
+    git branch --merged master
+
 ### Look through historical log:
     git log --oneline --date-order --graph --decorate -10
 I suggest using "alias.logs".  See [[Git - General Prerequisites]].  then you get just type `git logs -10`
