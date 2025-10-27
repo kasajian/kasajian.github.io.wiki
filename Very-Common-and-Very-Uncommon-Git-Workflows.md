@@ -20,7 +20,9 @@ This should launch something like WinMerge, or whatever you have configured.
 These two commands are probably used 100 times more than any other command.
 
 ### I want to see if anything on my branch does not exist on master
-    git branch --merged master
+    git checkout head
+    git merge origin/master
+    git diff --name-only origin/master...head
 
 ### I want to see all local branches that have been fully merged into the main branch
     git branch --merged master
