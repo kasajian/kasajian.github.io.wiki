@@ -19,6 +19,9 @@ This should launch something like WinMerge, or whatever you have configured.
     git commit -m "Stuff I just did comment"
 These two commands are probably used 100 times more than any other command.
 
+### I want to see if anything on my branch does not exist on master
+    git branch --merged master
+
 ### Look through historical log:
     git log --oneline --date-order --graph --decorate -10
 I suggest using "alias.logs".  See [[Git - General Prerequisites]].  then you get just type `git logs -10`
