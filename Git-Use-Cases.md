@@ -2,6 +2,9 @@ Try the workflows at:
 * http://pcottle.github.io/learnGitBranching/?NODEMO
 * http://www.wei-wang.com/ExplainGitWithD3/
 
+### The Git Commands Ally Piechowski Runs Before Reading Any Code
+##### [[The Git Commands Ally Piechowski Runs Before Reading Any Code]] 
+
 ### How to check out same files locally that's in a PR
 ##### [[How to check out same files locally that's in a PR]] 
 
